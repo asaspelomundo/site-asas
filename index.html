@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/fotos/abertura-1920.webp" imagesrcset="assets/fotos/abertura-900.webp 900w, assets/fotos/abertura-1400.webp 1400w, assets/fotos/abertura-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css?v=14">
+  <link rel="stylesheet" href="css/style.css?v=15">
 
   <script>document.documentElement.classList.add('js');</script>
 
@@ -141,6 +141,26 @@
           </a>
         </div>
       </div>
+    </section>
+
+    <!-- ============ CONFIANÇA ============ -->
+    <!-- Selo Cadastur PROVISÓRIO: ícone no lugar do selo oficial. Quando chegar o arquivo do selo,
+         trocar o <svg> do primeiro item por <img src="assets/selo-cadastur.webp" alt="Selo Cadastur">. -->
+    <section class="proof" aria-label="Por que viajar com a Asas">
+      <ul class="container proof__list">
+        <li class="proof__item" data-reveal>
+          <span class="proof__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.3-3 7.9-7 9.5-4-1.6-7-5.2-7-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg></span>
+          <div><strong>Cadastur regular</strong><span>Agência de turismo cadastrada no Ministério do Turismo</span></div>
+        </li>
+        <li class="proof__item" data-reveal>
+          <span class="proof__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c.6-3.3 2.8-5.2 5.5-5.2s4.9 1.9 5.5 5.2"/><path d="M15.5 5.2a3 3 0 0 1 0 5.7M17.2 14.6c1.8.6 3 2.3 3.3 4.9"/></svg></span>
+          <div><strong>Mais de 300</strong><span>clientes atendidos</span></div>
+        </li>
+        <li class="proof__item" data-reveal>
+          <span class="proof__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg></span>
+          <div><strong>Avaliações reais</strong><span>publicadas com autorização dos clientes</span></div>
+        </li>
+      </ul>
     </section>
 
     <!-- ============ 2. DIFERENCIAIS ============ -->
@@ -287,12 +307,12 @@
               <a class="svc__link" data-wa="grupos" target="_blank" rel="noopener" href="https://wa.me/5511915978283">Conheça nossas experiências em grupo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </article>
-          <article class="svc svc--fran" data-reveal>
+          <article class="svc" data-reveal>
             <div class="svc__media"><img src="assets/fotos/servico-curadoria.webp" alt="Janela de avião com a luz do fim de tarde" loading="lazy"></div>
             <div class="svc__body">
-              <h3>Curadoria de milhas com Fran Carrillo</h3>
-              <p>Descubra como seus pontos e milhas podem participar dos seus próximos planos de viagem, com a orientação da Fran.</p>
-              <a class="svc__link" data-curadoria target="_blank" rel="noopener" href="https://www.francarrillo.com.br/">Conheça a curadoria da Fran <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <h3>Curadoria de viagens e experiências</h3>
+              <p>Passeios, hospedagens e experiências selecionados para o que você quer viver em cada destino, com o motivo de cada escolha.</p>
+              <a class="svc__link" data-wa="curadoria" target="_blank" rel="noopener" href="https://wa.me/5511915978283">Quero uma curadoria para a minha viagem <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </article>
         </div>
@@ -337,23 +357,23 @@
             <ol class="steps__grid">
               <li class="step">
                 <span class="step__n">1</span>
-                <h3>Descobrimos o que torna essa viagem especial</h3>
-                <p>Seu momento, suas preferências e o que você quer viver orientam o início do planejamento. Também entendemos as datas, quem viaja e o investimento previsto.</p>
+                <h3>Você conta a viagem dos sonhos</h3>
+                <p>Conte o que você quer viver, quem vai viajar, as datas e o investimento previsto. É daí que o planejamento começa.</p>
               </li>
               <li class="step">
                 <span class="step__n">2</span>
-                <h3>Definimos o seu planejamento</h3>
-                <p>Você conhece o serviço indicado, o que ele inclui, o investimento e o prazo. Com a contratação confirmada, iniciamos a pesquisa personalizada.</p>
+                <h3>A gente monta a curadoria e o orçamento</h3>
+                <p>Selecionamos destinos, hospedagens, voos e experiências que combinam com você e explicamos o motivo de cada escolha.</p>
               </li>
               <li class="step">
                 <span class="step__n">3</span>
-                <h3>Transformamos preferências em escolhas</h3>
-                <p>Selecionamos as possibilidades que combinam com a sua viagem e explicamos os motivos de cada recomendação. Os ajustes seguem a curadoria contratada.</p>
+                <h3>Você aprova e só faz as malas</h3>
+                <p>Com a sua aprovação, cuidamos das reservas e conferimos cada detalhe. Para você, fica só a bagagem.</p>
               </li>
               <li class="step">
                 <span class="step__n">4</span>
-                <h3>Organizamos os detalhes para você aproveitar</h3>
-                <p>Após sua aprovação, conduzimos a contratação da viagem e orientamos as próximas etapas, com conferência das reservas e o acompanhamento previsto nos serviços escolhidos.</p>
+                <h3>A gente acompanha antes, durante e depois</h3>
+                <p>Da preparação para o embarque até a volta para casa, você conta com a nossa equipe em cada etapa da viagem.</p>
               </li>
             </ol>
           </div>
@@ -720,10 +740,6 @@
               <h3>Loja física</h3>
             </div>
             <a class="info-card__addr" href="https://www.google.com/maps/search/?api=1&query=Rua%20Professor%20Tib%C3%A9rio%20Justo%20da%20Silva%2C%20475%2C%20S%C3%A3o%20Roque%20SP" target="_blank" rel="noopener">Rua Professor Tibério Justo da Silva, 475, Sala 2, Jardim Flórida, São Roque/SP, CEP 18133-000</a>
-            <div class="soon">
-              <span class="soon__label">Licitações públicas</span>
-              <span class="soon__tag">Em breve</span>
-            </div>
           </div>
         </div>
       </div>
@@ -771,7 +787,6 @@
       </div>
       <div class="footer__meta">
         <a href="politica-de-privacidade.html">Política de privacidade</a>
-        <span class="footer__soon">Licitações públicas — Em breve</span>
         <p>© <span data-year>2026</span> Asas Pelo Mundo</p>
         <a href="#inicio" class="to-top">Voltar ao topo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
       </div>
@@ -794,6 +809,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/MotionPathPlugin.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
-  <script src="js/main.js?v=7" defer></script>
+  <script src="js/main.js?v=8" defer></script>
 </body>
 </html>

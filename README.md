@@ -45,6 +45,14 @@ As fotos ficam no próprio site. Só as fontes (Google Fonts) e as bibliotecas d
 - **Hospedagem:** desde 09/11, `asaspelomundo.com` e `www.asaspelomundo.com` abrem o site pela **Vercel**, a partir deste repositório. A política de privacidade foi atualizada (Vercel no lugar de Hostinger). Na Vercel, o `.htaccess` não vale; os redirecionamentos de domínio ficam nas configurações do projeto na Vercel. As seções sobre a Hostinger abaixo só valem se o site voltar para lá.
 - CSS em `?v=14` e JS em `?v=7`.
 
+## O que mudou em 14/12/2026 (prévia para aprovação da Fran)
+
+- **Faixa de confiança** logo abaixo da abertura (`.proof`): "Cadastur regular", "Mais de 300 clientes atendidos" e "Avaliações reais, publicadas com autorização dos clientes". O selo Cadastur ainda é um ícone provisório: quando chegar o arquivo oficial, salvar como `assets/selo-cadastur.webp` e trocar o `<svg>` do primeiro item por `<img src="assets/selo-cadastur.webp" alt="Selo Cadastur">` (o CSS `.proof__icon img` já está pronto). O documento do Cadastur não vai no site, a pedido da Fran.
+- **Como funciona:** os 4 passos com os títulos da Fran (1. você conta a viagem dos sonhos; 2. a gente monta a curadoria e o orçamento; 3. você aprova e só faz as malas; 4. a gente acompanha antes, durante e depois).
+- **Serviços:** o cartão "Curadoria de milhas com Fran Carrillo" virou **"Curadoria de viagens e experiências"** e abre o WhatsApp da Maria (mensagem `curadoria`). A curadoria de milhas da Fran continua no bloco "Pontos e milhas" e no FAQ.
+- **Licitações públicas** saiu do bloco de contato e do rodapé.
+- CSS em `?v=15` e JS em `?v=8`.
+
 ## Configurações rápidas
 
 - **WhatsApp comercial e mensagens de cada botão:** topo de `js/main.js` (`WA_NUMBER` e `WA_MESSAGES`).

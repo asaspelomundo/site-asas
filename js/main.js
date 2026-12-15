@@ -21,6 +21,7 @@
     passagens: 'Olá, Maria! Vim pelo site da Asas e quero planejar meus voos (passagens aéreas).',
     cruzeiro: 'Olá, Maria! Vim pelo site da Asas e tenho interesse em um cruzeiro.',
     grupos: 'Olá, Maria! Vim pelo site da Asas e quero conhecer as experiências em grupo da Asas.',
+    curadoria: 'Olá, Maria! Vim pelo site da Asas e quero uma curadoria de viagem e experiências.',
     planejamento: 'Olá, Maria! Vim pelo site da Asas e quero conhecer os serviços de planejamento.',
     equipe: 'Olá, Maria! Vim pelo site da Asas e quero conversar com a equipe sobre a minha próxima viagem.',
   };
